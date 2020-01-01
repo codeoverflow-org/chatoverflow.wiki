@@ -6,7 +6,7 @@ on:
 jobs:
   deploy_wiki:
     name: 'Deploy wiki'
-    if: startsWith(github.repository, 'codeoverflow-org') # don't run this in forks
+#    if: startsWith(github.repository, 'codeoverflow-org') # don't run this in forks
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v1
@@ -30,5 +30,13 @@ jobs:
         run: |
           git commit --message "Deploy wiki with Github Actions"
           git push --force https://${GH_PAT}@github.com/codeoverflow-org/chatoverflow.wiki.git HEAD:master
+      - name: Deploy
+        uses: docker://peaceiris/gh-pages:v2
+        env:
+          PERSONAL_TOKEN: ${{ secrets.GH_PAT }}
+          PUBLISH_DIR: ./docs
+          EXTERNAL_REPOSITORY: joblo2213/chatoverflow-gh-pages #codeoverflow-org/chatoverflow-gh-pages
+          PUBLISH_BRANCH: master
+
 
 # This file is not included in the wiki.
