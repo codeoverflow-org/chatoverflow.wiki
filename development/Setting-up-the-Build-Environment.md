@@ -1,5 +1,5 @@
 This short tutorial is meant for developers and shows how to setup the build environment.  
-If you want to install and run ChatOverflow head over to [Installation](usage/Installation.md).
+If you want to install and run ChatOverflow head over to [Installation](Installation).
 
 ## Prerequisites
 
