@@ -1,5 +1,3 @@
-_Wiki for chatoverflow version [3.0.1-prealpha](https://github.com/codeoverflow-org/chatoverflow/releases/tag/3.0.1-prealpha)_
+[![](docs.codeoverflow.org-mockup.png)](https://docs.codeoverflow.org/)
 
-### Welcome to the Chat Overflow wiki!
-
-Please use the sidebar for navigation.
+### Wiki is available at https://docs.codeoverflow.org/.
